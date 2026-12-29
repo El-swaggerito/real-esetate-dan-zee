@@ -18,9 +18,11 @@ export default function Section({ id, title, description, button, children }) {
           <h2>{title}</h2>
           <p>{description}</p>
         </div>
-        <button className="button" onClick={toggleAll}>
-          {showAll ? 'Show Less' : button}
-        </button>
+        {button && (
+          <button className="button" onClick={toggleAll}>
+            {showAll ? 'Show Less' : button}
+          </button>
+        )}
       </div>
       <div className={showAll ? 'cards expanded' : 'cards'}>{cards}</div>
       {!showAll && (

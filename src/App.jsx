@@ -1,3 +1,4 @@
+import { useEffect } from 'react'
 import Header from './components/Header'
 import Hero from './components/Hero'
 import Section from './components/Section'
@@ -6,8 +7,24 @@ import Review from './components/Review'
 import Question from './components/Question'
 import Footer from './components/Footer'
 import './App.css'
+import About from './About'
 
 export default function App() {
+  useEffect(() => {
+    const section = window.location.hash.slice(1)
+    if (section) document.getElementById(section)?.scrollIntoView()
+  }, [])
+
+  if (window.location.pathname === '/about' || window.location.pathname === '/about/') {
+    return (
+      <>
+        <Header about />
+        <About />
+        <Footer />
+      </>
+    )
+  }
+
   return (
     <>
       <Header />

@@ -12,7 +12,7 @@ export default function Footer() {
               our available properties or get in touch with our team for personalized assistance.
             </p>
           </div>
-          <a className="button purple" href="#properties">
+          <a className="button purple" href="/#properties">
             Explore Properties
           </a>
         </div>
@@ -35,33 +35,33 @@ export default function Footer() {
         </div>
         <div className="links">
           <div>
-            <a href="#home">Home</a>
-            <a href="#home">Hero Section</a>
-            <a href="#services">Features</a>
-            <a href="#properties">Properties</a>
-            <a href="#reviews">Testimonials</a>
-            <a href="#faq">FAQ’s</a>
+            <a href="/#home">Home</a>
+            <a href="/#home">Hero Section</a>
+            <a href="/#services">Features</a>
+            <a href="/#properties">Properties</a>
+            <a href="/#reviews">Testimonials</a>
+            <a href="/#faq">FAQ’s</a>
           </div>
           <div>
-            <a href="#about">About Us</a>
-            <a href="#about">Our Story</a>
-            <a href="#properties">Our Works</a>
-            <a href="#faq">How It Works</a>
-            <span>Our Team</span>
-            <a href="#reviews">Our Clients</a>
+            <a href="/about">About Us</a>
+            <a href="/about#journey">Our Story</a>
+            <a href="/about#achievements">Our Works</a>
+            <a href="/about#steps">How It Works</a>
+            <a href="/about#team">Our Team</a>
+            <a href="/about#clients">Our Clients</a>
           </div>
           <div>
-            <a href="#properties">Properties</a>
-            <a href="#properties">Portfolio</a>
+            <a href="/#properties">Properties</a>
+            <a href="/#properties">Portfolio</a>
             <span>Categories</span>
           </div>
           <div>
-            <a href="#services">Services</a>
+            <a href="/#services">Services</a>
             <span>Valuation Mastery</span>
             <span>Strategic Marketing</span>
             <span>Negotiation Wizardry</span>
             <span>Closing Success</span>
-            <a href="#services">Property Management</a>
+            <a href="/#services">Property Management</a>
           </div>
           <div>
             <a href="#contact">Contact Us</a>

@@ -1,3 +1,5 @@
+import Stats from './Stats'
+
 function Service({ icon, label, link }) {
   return (
     <a className="service" href={link}>
@@ -19,24 +21,14 @@ export default function Hero() {
             the home that matches your dreams.
           </p>
           <div className="actions">
-            <a className="button" href="#about">
+            <a className="button" href="/about">
               Learn More
             </a>
             <a className="button purple" href="#properties">
               Browse Properties
             </a>
           </div>
-          <div className="stats">
-            <div>
-              <strong>200+</strong>Happy Customers
-            </div>
-            <div>
-              <strong>10k+</strong>Properties For Clients
-            </div>
-            <div>
-              <strong>16+</strong>Years of Experience
-            </div>
-          </div>
+          <Stats />
         </div>
         <div className="photo">
           <img className="hero-image" src="/images/hero.png" alt="Blue glass towers" />
