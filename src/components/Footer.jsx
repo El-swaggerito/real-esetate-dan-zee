@@ -1,3 +1,5 @@
+import { Link } from 'react-router-dom'
+
 export default function Footer() {
   return (
     <footer>
@@ -12,9 +14,9 @@ export default function Footer() {
               our available properties or get in touch with our team for personalized assistance.
             </p>
           </div>
-          <a className="button purple" href="/#properties">
+          <Link className="button purple" to="/#properties">
             Explore Properties
-          </a>
+          </Link>
         </div>
       </section>
       <div id="contact" className="container">
@@ -35,37 +37,22 @@ export default function Footer() {
         </div>
         <div className="links">
           <div>
-            <a href="/#home">Home</a>
-            <a href="/#home">Hero Section</a>
-            <a href="/#services">Features</a>
-            <a href="/#properties">Properties</a>
-            <a href="/#reviews">Testimonials</a>
-            <a href="/#faq">FAQ’s</a>
+            <Link to="/">Home</Link>
+            <Link to="/#home">Hero Section</Link>
+            <Link to="/#reviews">Testimonials</Link>
+            <Link to="/#faq">FAQ’s</Link>
           </div>
           <div>
-            <a href="/about">About Us</a>
-            <a href="/about#journey">Our Story</a>
-            <a href="/about#achievements">Our Works</a>
-            <a href="/about#steps">How It Works</a>
-            <a href="/about#team">Our Team</a>
-            <a href="/about#clients">Our Clients</a>
+            <Link to="/about">About Us</Link>
+            <Link to="/about#journey">Our Story</Link>
+            <Link to="/about#achievements">Our Works</Link>
+            <Link to="/about#steps">How It Works</Link>
+            <Link to="/about#team">Our Team</Link>
+            <Link to="/about#clients">Our Clients</Link>
           </div>
           <div>
-            <a href="/#properties">Properties</a>
-            <a href="/#properties">Portfolio</a>
-            <span>Categories</span>
-          </div>
-          <div>
-            <a href="/#services">Services</a>
-            <span>Valuation Mastery</span>
-            <span>Strategic Marketing</span>
-            <span>Negotiation Wizardry</span>
-            <span>Closing Success</span>
-            <a href="/#services">Property Management</a>
-          </div>
-          <div>
-            <a href="#contact">Contact Us</a>
-            <a href="#contact">Contact Form</a>
+            <Link to="#contact">Contact Us</Link>
+            <Link to="#contact">Contact Form</Link>
             <span>Our Offices</span>
           </div>
         </div>

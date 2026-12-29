@@ -1,12 +1,14 @@
+import { Link } from 'react-router-dom'
+
 import Stats from './Stats'
 
 function Service({ icon, label, link }) {
   return (
-    <a className="service" href={link}>
+    <Link className="service" to={link}>
       <span>↗</span>
       <img src={'/images/' + icon + '.png'} alt="" />
       {label}
-    </a>
+    </Link>
   )
 }
 
@@ -21,20 +23,17 @@ export default function Hero() {
             the home that matches your dreams.
           </p>
           <div className="actions">
-            <a className="button" href="/about">
+            <Link className="button" to="/about">
               Learn More
-            </a>
-            <a className="button purple" href="#properties">
+            </Link>
+            <Link className="button purple" to="#properties">
               Browse Properties
-            </a>
+            </Link>
           </div>
           <Stats />
         </div>
         <div className="photo">
           <img className="hero-image" src="/images/hero.png" alt="Blue glass towers" />
-          <a href="#properties">
-            <img className="badge" src="/images/badge.png" alt="Discover your dream property" />
-          </a>
         </div>
       </section>
       <section id="services">

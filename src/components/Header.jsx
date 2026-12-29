@@ -1,24 +1,23 @@
-export default function Header({ about }) {
+import { Link, NavLink } from 'react-router-dom'
 
+export default function Header() {
   return (
     <header id="home">
       <div className="container navigation">
-        <a href="/">
+        <Link to="/">
           <img className="logo" src="/images/logo.png" alt="Estatein" />
-        </a>
+        </Link>
         <nav>
-          <a className={about ? '' : 'button'} href="/">
+          <NavLink to="/" className={({ isActive }) => (isActive ? 'button' : '')}>
             Home
-          </a>
-          <a className={about ? 'button' : ''} href="/about">
+          </NavLink>
+          <NavLink to="/about" className={({ isActive }) => (isActive ? 'button' : '')}>
             About Us
-          </a>
-          <a href="/#properties">Properties</a>
-          <a href="/#services">Services</a>
+          </NavLink>
         </nav>
-        <a className="button" href="#contact">
+        <Link className="button" to="#contact">
           Contact Us
-        </a>
+        </Link>
       </div>
     </header>
   )
