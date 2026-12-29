@@ -1,122 +1,99 @@
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
+import Header from './components/Header'
+import Hero from './components/Hero'
+import Section from './components/Section'
+import Property from './components/Property'
+import Review from './components/Review'
+import Question from './components/Question'
+import Footer from './components/Footer'
 import './App.css'
 
-function App() {
-  const [count, setCount] = useState(0)
-
+export default function App() {
   return (
     <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
-        </div>
-        <div>
-          <h1>Get started</h1>
-          <p>
-            Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
-          </p>
-        </div>
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
+      <Header />
+      <main>
+        <Hero />
+        <Section
+          id="properties"
+          title="Featured Properties"
+          button="View All Properties"
+          description='Explore our handpicked selection of featured properties. Each listing offers a glimpse into exceptional homes and investments available through Estatein. Click "View Details" for more information.'
         >
-          Count is {count}
-        </button>
-      </section>
-
-      <div className="ticks"></div>
-
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
-
-      <div className="ticks"></div>
-      <section id="spacer"></section>
+          <Property
+            image="villa"
+            name="Seaside Serenity Villa"
+            beds="4"
+            baths="3"
+            description="A stunning 4-bedroom, 3-bathroom villa in a peaceful suburban neighborhood"
+          />
+          <Property
+            image="apartment"
+            name="Metropolitan Haven"
+            beds="2"
+            baths="2"
+            description="A chic and fully-furnished 2-bedroom apartment with panoramic city views"
+          />
+          <Property
+            image="tower"
+            name="Rustic Retreat Cottage"
+            beds="3"
+            baths="3"
+            description="An elegant 3-bedroom, 2.5-bathroom townhouse in a gated community"
+          />
+        </Section>
+        <Section
+          id="reviews"
+          title="What Our Clients Say"
+          button="View All Testimonials"
+          description="Read the success stories and heartfelt testimonials from our valued clients. Discover why they chose Estatein for their real estate needs."
+        >
+          <Review title="Exceptional Service!" photo="wade" name="Wade Warren" state="California">
+            Our experience with Estatein was outstanding. Their team's dedication and
+            professionalism made finding our dream home a breeze. Highly recommended!
+          </Review>
+          <Review
+            title="Efficient and Reliable"
+            photo="emelie"
+            name="Emelie Thomson"
+            state="Florida"
+          >
+            Estatein provided us with top-notch service. They helped us sell our property quickly
+            and at a great price. We couldn't be happier with the results.
+          </Review>
+          <Review title="Trusted Advisors" photo="john" name="John Mans" state="Nevada">
+            The Estatein team guided us through the entire buying process. Their knowledge and
+            commitment to our needs were impressive. Thank you for your support!
+          </Review>
+        </Section>
+        <Section
+          id="faq"
+          title="Frequently Asked Questions"
+          button="View All FAQ’s"
+          description="Find answers to common questions about Estatein's services, property listings, and the real estate process. We're here to provide clarity and assist you every step of the way."
+        >
+          <Question
+            title="How do I search for properties on Estatein?"
+            description="Learn how to use our user-friendly search tools to find properties that match your criteria."
+          >
+            Open Featured Properties and use the arrows to browse. Select View Property Details to
+            see a larger photo and the asking price.
+          </Question>
+          <Question
+            title="What documents do I need to sell my property through Estatein?"
+            description="Find out about the necessary documentation for listing your property with us."
+          >
+            Ask your agent for a checklist for your area. Have your proof of ownership and recent
+            property records handy.
+          </Question>
+          <Question
+            title="How can I contact an Estatein agent?"
+            description="Discover the different ways you can get in touch with our experienced agents."
+          >
+            Choose Contact Us to find the email field at the bottom of this page.
+          </Question>
+        </Section>
+      </main>
+      <Footer />
     </>
   )
 }
-
-export default App
